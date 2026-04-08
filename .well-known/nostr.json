@@ -1,0 +1,13 @@
+{
+  "names": {
+    "admin": "2aff003075f76605752599332d255b46d67027d93f9ddb1ab20430ad8c06a04f",
+    "_": "2aff003075f76605752599332d255b46d67027d93f9ddb1ab20430ad8c06a04f"
+  },
+  "relays": {
+    "2aff003075f76605752599332d255b46d67027d93f9ddb1ab20430ad8c06a04f": [
+      "wss://relay.damus.io",
+      "wss://nos.lol",
+      "wss://offchain.pub"
+    ]
+  }
+}
